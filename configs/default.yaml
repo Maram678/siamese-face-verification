@@ -1,0 +1,26 @@
+# Architecture and hyperparameters match the original Kaggle run unless noted.
+seed: 42
+
+data:
+  root: data/lfw_funneled      # extracted LFW folder: one sub-folder per person
+  image_size: 105
+  batch_size: 32
+  num_workers: 2
+  min_images_per_person: 2     # people with a single image cannot form a positive pair
+  # The original split 80/20 over pairs. Here people are split, and a test set is added.
+  val_fraction: 0.1
+  test_fraction: 0.1
+
+model:
+  hidden_dim: 256
+  embedding_dim: 128
+
+training:
+  epochs: 2
+  learning_rate: 0.001
+  margin: 1.0
+  log_every: 50                # print the running training loss every N batches
+  output_dir: outputs
+
+verification:
+  threshold: 0.5               # distance below this means "same person" (notebook value)
