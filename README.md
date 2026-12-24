@@ -197,3 +197,7 @@ The architecture, input size, loss, margin, optimiser, learning rate, batch size
 Refactored from my Kaggle notebook, [FaceRecognition(SiameseNetwork+ConstactiveLoss2)](https://www.kaggle.com/code/maramkhalid67/facerecognition-siamesenetwork-constactiveloss2).
 
 The method is the standard Siamese formulation and is not original to this project. The contrastive loss is from Hadsell, Chopra and LeCun, "Dimensionality Reduction by Learning an Invariant Mapping" (2006). The 105 x 105 input size is the one used by Koch, Zemel and Salakhutdinov in "Siamese Neural Networks for One-shot Image Recognition" (2015); the network here is smaller than theirs.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
